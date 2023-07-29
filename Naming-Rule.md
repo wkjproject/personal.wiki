@@ -25,7 +25,7 @@
 |링크|link|
 
 
-# subfix
+# Subfix
 |분류|subfix|부가설명|
 |:---:|:---:|:---:|
 |그림자|shadow|
@@ -35,7 +35,7 @@
 |카테고리|cate|
 |순위|rank|
 
-# suffix
+# Suffix
 |분류|suffix|부가설명|
 |:---:|:---:|:---:|
 |상태변화|on/off/over/hit/focus|
