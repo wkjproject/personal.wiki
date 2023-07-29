@@ -1,6 +1,6 @@
-#공통규칙
+# 공통규칙
    + Naming은 영어 소문자로 시작한다
-   + Naming은 [형태(prefix)](#Prefix)_의미(subfix)를 기본으로 하되 필요할 경우 _상태(suffix)를 추가한다
+   + Naming은 [형태(prefix)](# Prefix)_의미(subfix)를 기본으로 하되 필요할 경우 _상태(suffix)를 추가한다
       + 형태 : button (btn), div(box), ul(list), li(item), form(frm) ...
       + 의미 : news (news), entertainment (emt), naverpay (npay), navertv (ntv) ...
       + 상태 : _on, _off, _top, _mid, _fst, _lst ...
@@ -8,7 +8,7 @@
    + ID는 사용을 금지하고 class만 사용하며 필요할 경우 class를 수정자로 사용한다
       + 예시 : `<div class="box_emt box_emt_off">`
 
-#Prefix
+# Prefix
 |분류|prefix|부가설명|
 |:---:|:---:|:---:|
 |타이틀|tit|
