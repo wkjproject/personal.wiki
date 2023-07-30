@@ -32,3 +32,4 @@
 |배경|bg|
 |텍스트|txt|
 |링크|link|
+|숨겨진 것들|hid|hid_frm, hid_box ...|
