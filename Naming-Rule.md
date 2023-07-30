@@ -14,6 +14,9 @@
    + ID를 사용 할 필요가 있을 때에는 class 명에 __ 붙인 naming을 ID로 사용한다
       + 예시 : `<div id="main_t_l_box__" class="main_t_l_box">`
 
+   + 필요할 경우 형태 페이지명_상중하_좌우_형태 뒤에 _세부사항 을 계속해서 추가 할 수 있다
+      + 예시 : `<li id="main_t_m_ico_nlogo__" class="main_t_m_ico_nlogo">`
+
 # 형태(prefix)
 |prefix|약어|부가설명|
 |:---:|:---:|:---:|
