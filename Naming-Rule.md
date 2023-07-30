@@ -11,8 +11,8 @@
    + 페이지 전체를 감싸는 container나 상중하, 좌우를 판별하기 어려운 경우에는 상중하 혹은 좌우를 생략 가능하다
       + 예시 : `<div class="main_box">`
 
-   + ID는 사용을 금지하고 class만 사용하며 필요할 경우 기존 class name에 __ 붙인 naming을 class modifier로 사용한다
-      + 예시 : `<div class="main_t_l_box main_t_l_box__">`
+   + ID를 사용 할 필요가 있을 때에는 class 명에 __ 붙인 naming을 ID로 사용한다
+      + 예시 : `<div id="main_t_l_box__" class="main_t_l_box">`
 
 # 형태(prefix)
 |prefix|약어|부가설명|
