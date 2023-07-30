@@ -6,7 +6,7 @@
       + 상중하 : top (t), middle (m), bottom (b)
       + 좌우 : left (l), right (r)
       + 형태 : button (btn), div(box), ul(list), li(item), form(frm) ...
-      + 예시 : main_t_l_btn
+      + 예시 : `main_t_l_btn`
 
    + 페이지 전체를 감싸는 container나 상중하, 좌우를 판별하기 어려운 경우에는 상중하 혹은 좌우를 생략 가능하다
       + 예시 : `<div class="main_box">`
